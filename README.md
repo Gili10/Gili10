@@ -18,7 +18,6 @@ Estudante da área de tecnologia, com interesse em **Inteligência Artificial, V
 Meu projeto principal é um estudo comparativo de **redes neurais convolucionais (CNNs) para classificação de imagens de células sanguíneas**, incluindo a análise de imagens celulares parasitadas e não parasitadas.
 
 - [Repositório principal do TCC: estudo-imagens-celulares](https://github.com/Gili10/estudo-imagens-celulares)
-- [Repositório complementar de código e experimentos](https://github.com/Gili10/estudos-imagens-celulares) — material secundário relacionado ao TCC.
 
 ## Tecnologias
 
