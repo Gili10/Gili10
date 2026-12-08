@@ -1,54 +1,36 @@
 # Olá, eu sou Giliard Gomes Martins 👋
 
-## Sobre Mim
+Estudante de **Engenharia de Software na UNINTER**, com interesse em desenvolvimento de software, **Inteligência Artificial** e **computação em nuvem**. Neste perfil, reúno projetos acadêmicos, estudos práticos e trabalhos selecionados.
 
-Estudante da área de tecnologia, com interesse em **Inteligência Artificial, Visão Computacional, Ciência de Dados, desenvolvimento de software e computação em nuvem**. Neste perfil compartilho projetos acadêmicos, estudos e experiências práticas.
+## Em destaque
 
-## Formação Acadêmica
+- **Formação:** Engenharia de Software — UNINTER.
+- **TCC:** estudo comparativo de redes neurais convolucionais (CNNs) para classificação de imagens de células sanguíneas. [Acesse o repositório do TCC](https://github.com/Gili10/estudo-imagens-celulares).
+- **Atividade Extensionista III:** nota **9,7**.
+- **Estágio obrigatório:** concluído.
 
-- **Engenharia de Software — UNINTER**
-- Estudos e projetos relacionados a **Análise e Desenvolvimento de Sistemas**.
+## Projetos selecionados
 
-## Experiência de Estágio
-
-- **Estágio obrigatório concluído.**
-
-## TCC: estudo-imagens-celulares
-
-Meu projeto principal é um estudo comparativo de **redes neurais convolucionais (CNNs) para classificação de imagens de células sanguíneas**, incluindo a análise de imagens celulares parasitadas e não parasitadas.
-
-- [Repositório principal do TCC: estudo-imagens-celulares](https://github.com/Gili10/estudo-imagens-celulares)
-
-## Tecnologias
-
-**Python** · **TensorFlow** · **Keras** · **CNNs** · **OpenCV** · **SQL** · **AWS** · **Git/GitHub**
-
-## Certificações
-
-- **Introdução à Ciência de Dados** — Santander Open Academy.
-
-## Documentação e Certificações
-
-Seção preparada para adicionar links a certificados, declaração de estágio, materiais de extensão e atividades acadêmicas quando esses arquivos estiverem disponíveis no GitHub.
-
-## Projetos em Destaque
-
-### Portfólio profissional
-
-- [Site e portfólio pessoal](https://github.com/Gili10/https-giliardmartins.github.io)
-
-### Projetos acadêmicos
-
-- [Triagem hospitalar e cadastro de estados](https://github.com/Gili10/triagem-hospitalar-e-hash-estados) — estruturas de dados: lista encadeada com prioridade e tabela hash.
+- [TCC — estudo de imagens celulares](https://github.com/Gili10/estudo-imagens-celulares)
+- [Portfólio profissional](https://github.com/Gili10/https-giliardmartins.github.io)
+- [Triagem hospitalar e cadastro de estados](https://github.com/Gili10/triagem-hospitalar-e-hash-estados) — estruturas de dados com lista encadeada prioritária e tabela hash.
 - [Projeto Unity com AR/VR](https://github.com/Gili10/-unity-ar-vr-nota100)
 - [Artigos e trabalhos acadêmicos](https://github.com/Gili10/ARTIGOS)
 
-### Laboratórios e estudos AWS
+## Estudos em computação em nuvem
 
-- [IAM e gestão de usuários](https://github.com/Gili10/aws-lab-iam-giliard)
-- [EC2](https://github.com/Gili10/Laborat-rio-3-Introdu-o-ao-Amazon-EC2)
-- [VPC e servidor web](https://github.com/Gili10/aws-lab-vpc-o-link-do-reposit-rio-ser-https-github.com-Gili10-aws-lab-vpc.)
+- [Laboratório de IAM e gestão de usuários na AWS](https://github.com/Gili10/aws-lab-iam-giliard)
+- [Laboratório com Amazon EC2](https://github.com/Gili10/Laborat-rio-3-Introdu-o-ao-Amazon-EC2)
 - [Outros repositórios AWS](https://github.com/Gili10?tab=repositories&q=AWS)
+
+## Tecnologias e interesses
+
+**Tecnologias:** Python · TensorFlow · Keras · CNNs · OpenCV · SQL · AWS · Git/GitHub  
+**Interesses:** Inteligência Artificial · Visão Computacional · Computação em Nuvem · DevOps
+
+## Certificação
+
+- **Introdução à Ciência de Dados** — Santander Open Academy.
 
 ---
 
