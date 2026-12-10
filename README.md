@@ -1,3 +1,22 @@
+## Projetos em destaque
+
+### Extensionista III — Agro Xaxim Pro
+
+Sistema de controle de estoque inteligente para agricultura familiar e segurança alimentar, desenvolvido no projeto de extensão da UNINTER.
+
+<p align="center">
+  <img src="assets/extensionista-iii-dashboard.png" alt="Dashboard do Agro Xaxim Pro" width="48%">
+  <img src="assets/extensionista-iii-showcase.png" alt="Apresentação do projeto Agro Xaxim Pro" width="48%">
+</p>
+
+### Programação III — Estrutura de Dados
+
+Projeto acadêmico com lista encadeada com prioridade e tabela hash, incluindo um sistema de triagem hospitalar.
+
+<p align="center">
+  <img src="assets/programacao-iii.png" alt="Projeto de Programação III sobre estruturas de dados" width="90%">
+</p>
+
 # Classificação de imagens de células sanguíneas
 
 Projeto de treinamento e comparação de modelos de redes neurais convolucionais para classificação de imagens. A descrição abaixo documenta o pipeline de treinamento apresentado no código; os dados, modelos treinados, gráficos e scripts auxiliares precisam estar disponíveis no ambiente de execução.
