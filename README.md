@@ -1,25 +1,27 @@
-# 🥽 Realidade Virtual e Aumentada – Matrizes 3D no Unity
+# Giliard Gomes Martins
 
-![Banner do Projeto](https://github.com/user-attachments/assets/549a3178-1bd5-43bc-bae3-5c5dde48e389)
+Estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, análise de dados, inteligência artificial e computação em nuvem. Aqui reúno projetos acadêmicos e práticos desenvolvidos durante minha formação.
 
-🎥 **Vídeo de Apresentação:**
-https://youtu.be/FuPpAEPX4lc
+## Projetos em destaque
 
-## 🏆 Projeto Final — Nota 100/100
+### 📊 Big Data com PySpark — Nota 100/100
+Projeto acadêmico de processamento distribuído com Python, PySpark, Apache Spark e Hadoop. As práticas analisam avaliações de filmes e incluem a soma de IDs de avaliações negativas e a comparação de palavras entre idiomas.
 
-Projeto acadêmico desenvolvido com Python, aplicando técnicas de análise de dados e conceitos de Engenharia de Software. A solução atendeu aos requisitos propostos, com código estruturado e documentado, e foi validada com nota máxima (100/100).
+**Resultados:** soma dos IDs `459.568.555` · diferença de `54.949 palavras`.
 
-**Ferramentas:** Python, Jupyter Notebook e Google Colab.
+[Ver projeto e relatório](https://github.com/Gili10/big-data-pyspark)
 
-# Projetos em destaque
+### 🥽 Realidade Aumentada e Virtual com Unity — Nota 100/100
+Projeto imersivo desenvolvido com Unity, AR Foundation e ferramentas XR.
 
-## Agro Xaxim Pro — Sistema Web / Full Stack
+[Ver repositório](https://github.com/Gili10/-unity-ar-vr-nota100) · [Assistir à demonstração](https://youtu.be/FuPpAEPX4lc)
 
-**Descrição:** Sistema web de controle de estoque inteligente para agricultura familiar e segurança alimentar.
+![Banner do projeto de Realidade Virtual e Aumentada](https://github.com/user-attachments/assets/549a3178-1bd5-43bc-bae3-5c5dde48e389)
 
-**Tecnologias:** Python, Flask, SQLite, Bootstrap 5, HTML, CSS e JavaScript.
+### 🌾 Agro Xaxim Pro — Sistema Web / Full Stack
+Sistema de controle de estoque voltado à agricultura familiar e à segurança alimentar, com gestão de produtos, movimentações e dashboard gerencial.
 
-**Funcionalidades:** Controle de estoque, gestão de produtos, monitoramento de movimentações, dashboard gerencial e apoio à agricultura familiar.
+**Tecnologias:** Python, Flask, SQLite, Bootstrap, HTML, CSS e JavaScript.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9653d1e1-e2f8-4952-9bce-0d7311645592" alt="Banner do Agro Xaxim Pro" width="90%">
@@ -30,22 +32,21 @@ Projeto acadêmico desenvolvido com Python, aplicando técnicas de análise de d
   <img src="assets/extensionista-iii-showcase.png" alt="Apresentação do Agro Xaxim Pro" width="48%">
 </p>
 
-## Estrutura de Dados — Algoritmos e Estruturas de Dados
+### 💻 Estrutura de Dados — Programação III
+Implementação em Python de uma lista encadeada com prioridade para triagem hospitalar e de uma tabela hash com encadeamento para cadastro de estados.
 
-**Descrição:** Projeto acadêmico desenvolvido em Python para aplicação prática de Lista Encadeada com Prioridade e Tabela Hash em um sistema de triagem hospitalar.
+[Ver repositório](https://github.com/Gili10/triagem-hospitalar-e-hash-estados)
 
-**Tecnologias:** Python e Estruturas de Dados.
+### ☁️ AWS Cloud Foundations
+Práticas de computação em nuvem com serviços AWS, incluindo gerenciamento de identidade, redes e infraestrutura.
 
-**Funcionalidades:** Lista Encadeada, Fila de Prioridade, Tabela Hash, triagem hospitalar e organização de pacientes.
+[Laboratório IAM](https://github.com/Gili10/aws-lab-iam-giliard) · [Laboratório VPC](https://github.com/Gili10/aws-lab-vpc-o-link-do-reposit-rio-ser-https-github.com-Gili10-aws-lab-vpc.) · [Laboratório EC2](https://github.com/Gili10/Laborat-rio-3-Introdu-o-ao-Amazon-EC2)
 
-<p align="center">
-  <img src="assets/programacao-iii.png" alt="Projeto acadêmico de Estrutura de Dados" width="90%">
-</p>
+## Em andamento
 
-## TCC — Classificação de Células Sanguíneas — Inteligência Artificial e Visão Computacional
+### 🧠 TCC — Estudo comparativo de CNNs para classificação de imagens de células sanguíneas
+Pesquisa em desenvolvimento que compara arquiteturas de Redes Neurais Convolucionais aplicadas à análise de imagens de células sanguíneas. O trabalho ainda está em andamento.
 
-**Descrição:** Projeto de Inteligência Artificial para classificação automática de células sanguíneas utilizando Redes Neurais Convolucionais (CNNs).
+**Tecnologias:** Python, TensorFlow/Keras, NumPy, Matplotlib e scikit-learn.
 
-**Tecnologias:** Python, TensorFlow, Keras, NumPy, Pandas e Matplotlib.
-
-**Funcionalidades:** Processamento de imagens, treinamento de CNNs, classificação de células sanguíneas e avaliação de desempenho dos modelos.
+[Ver repositório do TCC](https://github.com/Gili10/estudos-imagens-celulares)
