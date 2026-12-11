@@ -16,6 +16,10 @@ https://youtu.be/FuPpAEPX4lc
 **Funcionalidades:** Controle de estoque, gestão de produtos, monitoramento de movimentações, dashboard gerencial e apoio à agricultura familiar.
 
 <p align="center">
+  <img src="https://github.com/user-attachments/assets/9653d1e1-e2f8-4952-9bce-0d7311645592" alt="Banner do Agro Xaxim Pro" width="90%">
+</p>
+
+<p align="center">
   <img src="assets/extensionista-iii-dashboard.png" alt="Dashboard do Agro Xaxim Pro" width="48%">
   <img src="assets/extensionista-iii-showcase.png" alt="Apresentação do Agro Xaxim Pro" width="48%">
 </p>
