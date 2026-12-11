@@ -33,6 +33,10 @@ Sistema de controle de estoque voltado à agricultura familiar e à segurança a
 </p>
 
 ### 💻 Estrutura de Dados — Programação III
+<p align="center">
+  <img src="assets/programacao-iii.png" alt="Banner do projeto Estrutura de Dados — Programação III" width="100%">
+</p>
+
 Implementação em Python de uma lista encadeada com prioridade para triagem hospitalar e de uma tabela hash com encadeamento para cadastro de estados.
 
 [Ver repositório](https://github.com/Gili10/triagem-hospitalar-e-hash-estados)
