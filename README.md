@@ -5,6 +5,10 @@ Estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvime
 ## Projetos em destaque
 
 ### 📊 Big Data com PySpark — Nota 100/100
+<p align="center">
+  <img src="assets/big-data-banner.png" alt="Banner do projeto Big Data com PySpark" width="100%">
+</p>
+
 Projeto acadêmico de processamento distribuído com Python, PySpark, Apache Spark e Hadoop. As práticas analisam avaliações de filmes e incluem a soma de IDs de avaliações negativas e a comparação de palavras entre idiomas.
 
 **Resultados:** soma dos IDs `459.568.555` · diferença de `54.949 palavras`.
