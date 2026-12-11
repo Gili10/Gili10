@@ -4,20 +4,6 @@ Estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvime
 
 ## Projetos em destaque
 
-### 📊 Big Data com PySpark — Nota 100/100
-Projeto acadêmico de processamento distribuído com Python, PySpark, Apache Spark e Hadoop. As práticas analisam avaliações de filmes e incluem a soma de IDs de avaliações negativas e a comparação de palavras entre idiomas.
-
-**Resultados:** soma dos IDs `459.568.555` · diferença de `54.949 palavras`.
-
-[Ver projeto e relatório](https://github.com/Gili10/big-data-pyspark)
-
-### 🥽 Realidade Aumentada e Virtual com Unity — Nota 100/100
-Projeto imersivo desenvolvido com Unity, AR Foundation e ferramentas XR.
-
-[Ver repositório](https://github.com/Gili10/-unity-ar-vr-nota100) · [Assistir à demonstração](https://youtu.be/FuPpAEPX4lc)
-
-![Banner do projeto de Realidade Virtual e Aumentada](https://github.com/user-attachments/assets/549a3178-1bd5-43bc-bae3-5c5dde48e389)
-
 ### 🌾 Agro Xaxim Pro — Sistema Web / Full Stack
 Sistema de controle de estoque voltado à agricultura familiar e à segurança alimentar, com gestão de produtos, movimentações e dashboard gerencial.
 
@@ -31,6 +17,20 @@ Sistema de controle de estoque voltado à agricultura familiar e à segurança a
   <img src="assets/extensionista-iii-dashboard.png" alt="Dashboard do Agro Xaxim Pro" width="48%">
   <img src="assets/extensionista-iii-showcase.png" alt="Apresentação do Agro Xaxim Pro" width="48%">
 </p>
+
+### 📊 Big Data com PySpark — Nota 100/100
+Projeto acadêmico de processamento distribuído com Python, PySpark, Apache Spark e Hadoop. As práticas analisam avaliações de filmes e incluem a soma de IDs de avaliações negativas e a comparação de palavras entre idiomas.
+
+**Resultados:** soma dos IDs `459.568.555` · diferença de `54.949 palavras`.
+
+[Ver projeto e relatório](https://github.com/Gili10/big-data-pyspark)
+
+### 🥽 Realidade Aumentada e Virtual com Unity — Nota 100/100
+Projeto imersivo desenvolvido com Unity, AR Foundation e ferramentas XR.
+
+[Ver repositório](https://github.com/Gili10/-unity-ar-vr-nota100) · [Assistir à demonstração](https://youtu.be/FuPpAEPX4lc)
+
+![Banner do projeto de Realidade Virtual e Aumentada](https://github.com/user-attachments/assets/549a3178-1bd5-43bc-bae3-5c5dde48e389)
 
 ### 💻 Estrutura de Dados — Programação III
 <p align="center">
