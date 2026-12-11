@@ -5,6 +5,12 @@
 🎥 **Vídeo de Apresentação:**
 https://youtu.be/FuPpAEPX4lc
 
+## 🏆 Projeto Final — Nota 100/100
+
+Projeto acadêmico desenvolvido com Python, aplicando técnicas de análise de dados e conceitos de Engenharia de Software. A solução atendeu aos requisitos propostos, com código estruturado e documentado, e foi validada com nota máxima (100/100).
+
+**Ferramentas:** Python, Jupyter Notebook e Google Colab.
+
 # Projetos em destaque
 
 ## Agro Xaxim Pro — Sistema Web / Full Stack
